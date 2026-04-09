@@ -1,0 +1,6 @@
+[submodule "soluscarry-api"]
+	path = soluscarry-api
+	url = https://github.com/VerianCS/soluscarry-api.git
+[submodule "soluscarry-dashboard"]
+	path = soluscarry-dashboard
+	url = https://github.com/VerianCS/soluscarry-dashboard.git
